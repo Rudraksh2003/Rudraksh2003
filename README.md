@@ -1,5 +1,5 @@
 <h1 align="center">Hi there 👋, I'm Rudraksh Laddha!</h1>
-<h3 align="center">DevOps Engineer || Full Stack Developer || Technical Writer 🚀</h3>
+<h3 align="center">Software Engineer || Full Stack Developer || Technical Writer 🚀</h3>
 
  <p> <img src="https://octodex.github.com/images/Fintechtocat.png" align="right" alt="Coding" width="400"/> </p>
  
@@ -11,7 +11,7 @@
 
 - 🤝 I’m looking for help with **Learning New Technologies and Best Practices**
 
-- 💬 Ask me about **Java, Kubernetes, AWS, Shell, Docker, Terraform, Git, React**
+- 💬 Ask me about **Golang, Mysql, Kubernetes, AWS, Shell, Docker, Terraform, Git, React**
 
 - 📫 How to reach me **rudrakshladdha@gmail.com**
 
@@ -23,7 +23,7 @@
 <p align="center">
 <a href="https://x.com/Rudraksh_Laddha" target="blank"><img align="center" src="https://private-user-images.githubusercontent.com/74038190/241765460-cc4fe88c-7f7a-41d8-b449-34b7a178c1c6.gif?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjM4MDM1OTAsIm5iZiI6MTcyMzgwMzI5MCwicGF0aCI6Ii83NDAzODE5MC8yNDE3NjU0NjAtY2M0ZmU4OGMtN2Y3YS00MWQ4LWI0NDktMzRiN2ExNzhjMWM2LmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA4MTYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwODE2VDEwMTQ1MFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTdiNGM3OGYxYTVjZjYxYWFkMzA3YmExYTFjOWYyODg3NDkzZmU2YTM1YjkwYTMyOGI5YjUxZTMwYTE1MDIyY2MmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.rKCGO8Nh1vZBlOc8GepGTsQj2hxbtBw9-9aukQzX9mE" alt="https://twitter.com/rudraksh_laddha" height="30" width="40" /></a>
 <a href="https://www.linkedin.com/in/rudraksh-laddha2/" target="blank"><img align="center" src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" alt="https://www.linkedin.com/in/rudraksh-laddha-427b301a5/" height="30" width="40" /></a>
-<a href="https://rudraksh2003.github.io/portfolio/index.html" target="blank">
+<a href="https://rudrakshladdha.xyz" target="blank">
   <img align="center" src="https://github.com/Rudraksh2003/Rudraksh2003/blob/main/B%20(1)%20(1).png"  height="40" width="50"></a>
 
 </p>
